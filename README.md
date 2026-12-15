@@ -102,6 +102,7 @@ python test_groq.py
 - [ ] Show source page numbers with each answer
 - [ ] Add chat history / memory
 - [ ] Docker support
+<img width="1913" height="885" alt="image" src="https://github.com/user-attachments/assets/ba714066-894d-42e3-ad52-eb14ea2c322b" />
 
 ## 👤 Author
 
